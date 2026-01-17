@@ -1,2 +1,2 @@
-# Calculator
-Now you can calculate very compilated math problems.
+# Color Change
+Change the width of the page and the colors will change!
